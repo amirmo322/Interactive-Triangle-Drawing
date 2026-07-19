@@ -1,0 +1,21 @@
+import stddraw
+
+def draw_triangle(p1, p2, p3, color=None):
+    if color is not None:
+        stddraw.setPenColor(color)
+
+    stddraw.line(p1[0], p1[1], p2[0], p2[1])
+    stddraw.line(p2[0], p2[1], p3[0], p3[1])
+    stddraw.line(p3[0], p3[1], p1[0], p1[1])
+
+x1 = float(input("Enter x1: "))
+y1 = float(input("Enter y1: "))
+x2 = float(input("Enter x2: "))
+y2 = float(input("Enter y2: "))
+x3 = float(input("Enter x3: "))
+y3 = float(input("Enter y3: "))
+
+draw_triangle((x1, y1), (x2, y2), (x3, y3), stddraw.RED)
+stddraw.show()
+
+
